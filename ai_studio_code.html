@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>오늘의 로또 추천 - 매일 새로운 번호</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🍀 오늘의 로또 추천</h1>
+            <p id="current-date" class="date-text"></p>
+        </header>
+
+        <main id="lotto-display">
+            <!-- 로또 번호 세트가 자바스크립트에 의해 생성됩니다 -->
+        </main>
+
+        <footer>
+            <button onclick="window.location.reload()" class="refresh-btn">번호 새로고침</button>
+            <p class="notice">매일 00시를 기준으로 새로운 추천 번호가 생성됩니다.</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
